@@ -1,0 +1,1 @@
+{"description":"One line in the voice of the last pizza slice nobody took.","engines":{"node":">=22.18"},"name":"last-slice-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
